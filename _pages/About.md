@@ -30,9 +30,9 @@ liming.jiang(at)Polyu.edu.hk
 * Postdoctoral Research Fellow, Brunel University London, 2016.01-2016.08
 
 -In Industry
-* Project General Manager, Country Garden Group, 2019.05-2019.09 
-* Assistant Project General Manager, Country Garden Group, 2018.05-2019.04 
-* ‘Global Future Leader’ Program, Senior Manager, Country Garden Group, 2017.12-2018.05 
+* Project General Manager, Tianyu Project, 2019.05-2019.09 
+* Assistant Project General Manager, BGY-Jinmao Project, 2018.05-2019.04 
+* ‘Global Future Leader’ Program, Senior Manager, 2017.12-2018.05 
 * Assistant Engineer, Hengyu Special Structures Construction Co.Ltd., 2009.01-2010.12
 
 #### Research Interests
