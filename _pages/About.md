@@ -56,6 +56,7 @@ liming.jiang(at)Polyu.edu.hk
 * Vice Director of [International Joint Research Laboratory on Fire Safety Engineering](https://irhsfse.com/) (based in Tongji University).
 * Member of Education Committee of [International Association for Fire Safety Science (IAFSS)](https://iafss.org/). 
 * Member of Fire&life Safety Committee of [Council on Tall Buildings and Urban Habitat (CTBUH)](https://www.ctbuh.org/)
+* Member of Expert Panel for Major Building Maintenance, HKSAR (楼宇大型维修专家小组)
 * Fire Safety Expert Serving [Hong Kong Indepdent Committee in relation to the fire at Wang Fuk Court at Tai Po](https://www.ic-wangfukcourtfire.gov.hk/pdf/Appointment-of-experts-Prof-Usmani-and-Prof-Jiang-(English).pdf) (1/2).
 * Member of Accreditation Panel for Hong Kong Council for Accreditation of Academic and Vocational Qualifications, 2025.
 * Member of the Registration Committee under Fire Services (Registered Fire Engineers) Regulation, Hong Kong Fire Services Department.
